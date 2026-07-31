@@ -1,0 +1,328 @@
+%YAML:1.0
+---
+feature_bas_registration:
+   pair:
+      scan: "000"
+      scan: "001"
+   time:
+      local_time: "2025-1-8-6:42:39"
+   param:
+      DIR: "../wue_city"
+      sFormat: scan_io_uosr
+      secondScanFormat: scan_io_uosr
+      pMethod: STEREOGRAPHIC
+      nImages: 2
+      pParam: 2.
+      iWidth: 3600
+      iHeight: 1000
+      fMethod: SIFT_DET
+      dMethod: SIFT_DES
+      mMethod: RATIO
+      mParam: 0.
+      rMethod: RANSAC
+      minDistance: 50.
+      minInlier: 5.
+      minError: 50.
+   input:
+      first_input:
+         name:
+            scan: "000"
+         point:
+            amount: 13729039
+            time: 18.574234674
+         projection:
+            time: 2.1537765580000001
+         feature:
+            amount: 7718
+            fTime: 0.47309458599999998
+            dTime: 0.39525759599999999
+      second_input:
+         name:
+            scan: "001"
+         point:
+            amount: 15422756
+            time: 20.937990781
+         projection:
+            time: 2.426332162
+         feature:
+            amount: 9781
+            fTime: 0.58048503100000004
+            dTime: 0.38001941
+   matches:
+      amount: 87
+      filteration: 87
+      time: 0.103701708
+   reg:
+      bestError: 18.674736911327706
+      bestErrorIdx: 14.
+      time: 2.9164357989999998
+      bAlign: !!opencv-matrix
+         rows: 16
+         cols: 1
+         dt: f
+         data: [ 0.986137986, 0.0227322895, 0.164362863, 0.,
+             -0.0156087093, 0.9988873, -0.044503089, 0., -0.165191621,
+             0.0413206927, 0.985395491, 0., 2231.99805, -53.6878128,
+             -134.284775, 1. ]
+...
+---
+feature_bas_registration:
+   pair:
+      scan: "000"
+      scan: "001"
+   time:
+      local_time: "2025-1-8-6:51:58"
+   param:
+      DIR: "../wue_city"
+      sFormat: scan_io_uosr
+      secondScanFormat: scan_io_uosr
+      pMethod: PANNINI
+      nImages: 2
+      pParam: 1.
+      iWidth: 3600
+      iHeight: 1000
+      fMethod: SIFT_DET
+      dMethod: SIFT_DES
+      mMethod: RATIO
+      mParam: 0.
+      rMethod: RANSAC
+      minDistance: 50.
+      minInlier: 5.
+      minError: 50.
+   input:
+      first_input:
+         name:
+            scan: "000"
+         point:
+            amount: 13729039
+            time: 18.787052892999998
+         projection:
+            time: 1.937114118
+         feature:
+            amount: 5478
+            fTime: 0.46439199799999997
+            dTime: 0.36501259899999999
+      second_input:
+         name:
+            scan: "001"
+         point:
+            amount: 15422756
+            time: 20.750906430000001
+         projection:
+            time: 2.1608610019999999
+         feature:
+            amount: 7196
+            fTime: 0.42384496300000002
+            dTime: 0.351110433
+   matches:
+      amount: 59
+      filteration: 59
+      time: 0.077840871000000006
+   reg:
+      bestError: 18.426397217418092
+      bestErrorIdx: 10.
+      time: 1.6315403310000001
+      bAlign: !!opencv-matrix
+         rows: 16
+         cols: 1
+         dt: f
+         data: [ 0.986018479, 0.0232647993, 0.165003911, 0.,
+             -0.0168294422, 0.999046147, -0.0402927957, 0., -0.165783927,
+             0.0369525179, 0.98546952, 0., 2231.41357, -50.8337059,
+             -145.581436, 1. ]
+...
+---
+feature_bas_registration:
+   pair:
+      scan: "000"
+      scan: "001"
+   time:
+      local_time: "2025-1-8-7:11:20"
+   param:
+      DIR: "../wue_city"
+      sFormat: scan_io_uosr
+      secondScanFormat: scan_io_uosr
+      pMethod: CYLINDRICAL
+      nImages: 1
+      pParam: 0.
+      iWidth: 3600
+      iHeight: 1000
+      fMethod: SIFT_DET
+      dMethod: SIFT_DES
+      mMethod: RATIO
+      mParam: 0.
+      rMethod: RANSAC
+      minDistance: 50.
+      minInlier: 5.
+      minError: 50.
+   input:
+      first_input:
+         name:
+            scan: "000"
+         point:
+            amount: 13729039
+            time: 18.648298015999998
+         projection:
+            time: 1.3852095360000001
+         feature:
+            amount: 7678
+            fTime: 0.42787658000000001
+            dTime: 0.36218851200000002
+      second_input:
+         name:
+            scan: "001"
+         point:
+            amount: 15422756
+            time: 20.751672699
+         projection:
+            time: 1.5632091239999999
+         feature:
+            amount: 9884
+            fTime: 0.59198987000000003
+            dTime: 0.34698231299999999
+   matches:
+      amount: 91
+      filteration: 91
+      time: 0.102847879
+   reg:
+      bestError: 16.247448529973315
+      bestErrorIdx: 20.
+      time: 3.9434785749999999
+      bAlign: !!opencv-matrix
+         rows: 16
+         cols: 1
+         dt: f
+         data: [ 0.986006081, 0.0243039541, 0.164928198, 0.,
+             -0.0175084975, 0.99894166, -0.0425321274, 0., -0.165787354,
+             0.0390492901, 0.9853881, 0., 2231.08838, -46.6114655,
+             -137.799988, 1. ]
+...
+---
+feature_bas_registration:
+   pair:
+      scan: "000"
+      scan: "001"
+   time:
+      local_time: "2025-1-8-7:14:10"
+   param:
+      DIR: "../wue_city"
+      sFormat: scan_io_uosr
+      secondScanFormat: scan_io_uosr
+      pMethod: EQUIRECTANGULAR
+      nImages: 1
+      pParam: 0.
+      iWidth: 3600
+      iHeight: 1000
+      fMethod: SIFT_DET
+      dMethod: SIFT_DES
+      mMethod: RATIO
+      mParam: 0.
+      rMethod: RANSAC
+      minDistance: 50.
+      minInlier: 5.
+      minError: 50.
+   input:
+      first_input:
+         name:
+            scan: "000"
+         point:
+            amount: 13729039
+            time: 18.667339057
+         projection:
+            time: 1.239068552
+         feature:
+            amount: 9799
+            fTime: 0.45227063299999998
+            dTime: 0.39864883299999998
+      second_input:
+         name:
+            scan: "001"
+         point:
+            amount: 15422756
+            time: 20.758208184000001
+         projection:
+            time: 1.3673396040000001
+         feature:
+            amount: 11986
+            fTime: 0.403389371
+            dTime: 0.345040876
+   matches:
+      amount: 110
+      filteration: 110
+      time: 0.13029939500000001
+   reg:
+      bestError: 17.199437424683083
+      bestErrorIdx: 25.
+      time: 6.6868502830000001
+      bAlign: !!opencv-matrix
+         rows: 16
+         cols: 1
+         dt: f
+         data: [ 0.98606354, 0.0252574589, 0.164440855, 0.,
+             -0.0182087459, 0.998855352, -0.0442321189, 0., -0.165369824,
+             0.0406214185, 0.985394716, 0., 2225.7312, -41.9536667,
+             -147.880646, 1. ]
+...
+---
+feature_bas_registration:
+   pair:
+      scan: "000"
+      scan: "001"
+   time:
+      local_time: "2025-1-8-7:17:48"
+   param:
+      DIR: "../wue_city"
+      sFormat: scan_io_uosr
+      secondScanFormat: scan_io_uosr
+      pMethod: ZAXIS
+      nImages: 1
+      pParam: 0.
+      iWidth: 3600
+      iHeight: 1000
+      fMethod: SIFT_DET
+      dMethod: SIFT_DES
+      mMethod: RATIO
+      mParam: 0.
+      rMethod: RANSAC
+      minDistance: 50.
+      minInlier: 5.
+      minError: 50.
+   input:
+      first_input:
+         name:
+            scan: "000"
+         point:
+            amount: 13729039
+            time: 19.056611845999999
+         projection:
+            time: 1.1146169450000001
+         feature:
+            amount: 2350
+            fTime: 0.40977156599999998
+            dTime: 0.33613079499999998
+      second_input:
+         name:
+            scan: "001"
+         point:
+            amount: 15422756
+            time: 21.267079026000001
+         projection:
+            time: 1.258794754
+         feature:
+            amount: 2741
+            fTime: 0.38952286800000002
+            dTime: 0.32158832599999998
+   matches:
+      amount: 20
+      filteration: 20
+      time: 0.028378757000000001
+   reg:
+      bestError: 50.
+      bestErrorIdx: 0.
+      time: 0.18766427199999999
+      bAlign: !!opencv-matrix
+         rows: 16
+         cols: 1
+         dt: f
+         data: [ 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+             0., 0. ]

@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.22)
+project(kd-tree)
+set(CMAKE_CXX_STANDARD 23)
+
+CMAKE_MINIMUM_REQUIRED(VERSION 2.8 FATAL_ERROR)
+INCLUDE_DIRECTORIES(${/home/xiaoyue/Documents/opencv/include})
+FIND_PACKAGE( OpenCV REQUIRED )
+message( ${OpenCV_LIBS} )
+ADD_EXECUTABLE( kdtest kdtest.cpp slam6d/kd.cc)
+TARGET_INCLUDE_DIRECTORIES( kdtest PRIVATE include)
+TARGET_LINK_LIBRARIES( kdtest ${OpenCV_LIBS})

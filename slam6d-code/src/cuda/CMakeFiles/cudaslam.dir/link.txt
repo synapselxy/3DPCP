@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../obj/libcudaslam.a CMakeFiles/cudaslam.dir/grid.cc.o CMakeFiles/cudaslam.dir/tools.cc.o CMakeFiles/cudaslam.dir/cudaslam_generated_grid_kernel.cu.cpp.o
+/usr/bin/ranlib ../../obj/libcudaslam.a

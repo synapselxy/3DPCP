@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../obj/libspherical_quadtree.a CMakeFiles/spherical_quadtree.dir/spherical_quadtree.cc.o
+/usr/bin/ranlib ../../obj/libspherical_quadtree.a

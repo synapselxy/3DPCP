@@ -1,0 +1,5 @@
+CMAKE_MINIMUM_REQUIRED(VERSION 2.8 FATAL_ERROR)
+FIND_PACKAGE( OpenCV REQUIRED )
+include_directories(${/home/xiaoyue/Documents/opencv/include})
+ADD_EXECUTABLE( calibrate src/calibrate.cc )
+TARGET_LINK_LIBRARIES( calibrate ${OpenCV_LIBS} )

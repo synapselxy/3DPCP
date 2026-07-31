@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../obj/libscanclient.a CMakeFiles/scanclient.dir/clientInterface.cc.o CMakeFiles/scanclient.dir/sharedScan.cc.o CMakeFiles/scanclient.dir/cache/cacheObject.cc.o CMakeFiles/scanclient.dir/cache/cacheDataAccess.cc.o
+/usr/bin/ranlib ../../obj/libscanclient.a

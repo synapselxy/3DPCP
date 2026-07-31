@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../obj/libscanio.a CMakeFiles/scanio.dir/scan_io.cc.o CMakeFiles/scanio.dir/__/slam6d/io_types.cc.o CMakeFiles/scanio.dir/helper.cc.o
+/usr/bin/ranlib ../../obj/libscanio.a

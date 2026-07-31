@@ -1,0 +1,254 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "align::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-align-Debug-adeed21daafb28bfc6d8.json",
+					"name" : "align",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "average6DoFposes::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-average6DoFposes-Debug-5fa9ec3f860da4961cef.json",
+					"name" : "average6DoFposes",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "convergence::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-convergence-Debug-5d00bab6d2b31ed075a8.json",
+					"name" : "convergence",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frame_to_graph::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frame_to_graph-Debug-56ac400c61f7db8a6ada.json",
+					"name" : "frame_to_graph",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frames2kitti::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frames2kitti-Debug-cd795cc7e464a6f7dab8.json",
+					"name" : "frames2kitti",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frames2pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frames2pose-Debug-225f982ea7a4eb64cc92.json",
+					"name" : "frames2pose",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frames2riegl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frames2riegl-Debug-41e394948bd9728a1415.json",
+					"name" : "frames2riegl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frames2tum::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frames2tum-Debug-6c43557acb3b50f8c586.json",
+					"name" : "frames2tum",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "framesdiff2frames::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-framesdiff2frames-Debug-a6affbc8f1c09d83df98.json",
+					"name" : "framesdiff2frames",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "graph_balancer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-graph_balancer-Debug-bef751a2402c2155361d.json",
+					"name" : "graph_balancer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kitti2pose::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kitti2pose-Debug-c1d55d744b45737f23f7.json",
+					"name" : "kitti2pose",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kitti2scan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kitti2scan-Debug-8f03ce333d194b731fed.json",
+					"name" : "kitti2scan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "multFrames::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-multFrames-Debug-6ac0d6c016c6fb70e4ae.json",
+					"name" : "multFrames",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose2frames::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose2frames-Debug-8313bd61425eb956881b.json",
+					"name" : "pose2frames",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "riegl2frames::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-riegl2frames-Debug-5d5951d2f8b4f386bb6d.json",
+					"name" : "riegl2frames",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scan-Debug-ab394125b2b8a0574919.json",
+					"name" : "scan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scan2features::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scan2features-Debug-b5f2bf560bb6a3f10386.json",
+					"name" : "scan2features",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scan2scan_distance::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scan2scan_distance-Debug-d748b0c166937c46bdee.json",
+					"name" : "scan2scan_distance",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scan_diff::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scan_diff-Debug-13afbe8224122849bdde.json",
+					"name" : "scan_diff",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "slam6D::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-slam6D-Debug-15823cf94f1c2c93f654.json",
+					"name" : "slam6D",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "toGlobal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-toGlobal-Debug-fc3da1237ab6c6c70f8e.json",
+					"name" : "toGlobal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectoryLength::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectoryLength-Debug-1dc635b09e44a220f140.json",
+					"name" : "trajectoryLength",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "transformFrames::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-transformFrames-Debug-aef001e17e3a60007dd1.json",
+					"name" : "transformFrames",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xiaoyue/Documents/3DPCP/slam6d-cod/src/slam6d/cmake-build-debug",
+		"source" : "/home/xiaoyue/Documents/3DPCP/slam6d-cod/src/slam6d"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

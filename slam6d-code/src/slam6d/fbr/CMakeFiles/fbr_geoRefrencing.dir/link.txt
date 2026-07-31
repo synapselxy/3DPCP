@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../obj/libfbr_geoRefrencing.a CMakeFiles/fbr_geoRefrencing.dir/geoRefrencing.cc.o CMakeFiles/fbr_geoRefrencing.dir/fbr_global.cc.o
+/usr/bin/ranlib ../../../obj/libfbr_geoRefrencing.a

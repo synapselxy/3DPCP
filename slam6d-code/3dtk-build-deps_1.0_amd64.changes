@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Fri, 25 Oct 2024 13:13:58 +0200
+Source: 3dtk-build-deps
+Binary: 3dtk-build-deps
+Built-For-Profiles: noudeb
+Architecture: all
+Version: 1.0
+Distribution: unstable
+Urgency: low
+Maintainer: Equivs Dummy Package Generator <xiaoyue@xiaoyueliu-HP>
+Changed-By: Equivs Dummy Package Generator <xiaoyue@xiaoyueliu-HP>
+Description:
+ 3dtk-build-deps - Dummy package to fulfill package dependencies
+Changes:
+ 3dtk-build-deps (1.0) unstable; urgency=low
+ .
+   * First version
+Checksums-Sha1:
+ f945abe1593826e8e42e9bf95c655ffc97d0cdc6 2804 3dtk-build-deps_1.0_all.deb
+ 7847008e05477ae012d15bfe8b092f513559fa89 5968 3dtk-build-deps_1.0_amd64.buildinfo
+Checksums-Sha256:
+ 4073941494f9d189677deb4400146a26ffb479f1d9d7c1982ba6a84736de1baf 2804 3dtk-build-deps_1.0_all.deb
+ aae36c5c340f7a0cf851eb901988422acd19a3fc1326c68d8d097f64818ffffc 5968 3dtk-build-deps_1.0_amd64.buildinfo
+Files:
+ 6717dda788ee2e215b21d23329da8f2e 2804 misc optional 3dtk-build-deps_1.0_all.deb
+ c5fa5ce67124563d6cfced6e63e0f454 5968 misc optional 3dtk-build-deps_1.0_amd64.buildinfo

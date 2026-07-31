@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../obj/libcalibration.a CMakeFiles/calibration.dir/AprilTag.cc.o CMakeFiles/calibration.dir/Chessboard.cc.o CMakeFiles/calibration.dir/AprilTagDetector.cc.o CMakeFiles/calibration.dir/ArucoDetector.cc.o CMakeFiles/calibration.dir/ChessboardDetector.cc.o CMakeFiles/calibration.dir/CirclesGridDetector.cc.o CMakeFiles/calibration.dir/PinholeModel.cc.o CMakeFiles/calibration.dir/DetectionFileHandler.cpp.o
+/usr/bin/ranlib ../../obj/libcalibration.a

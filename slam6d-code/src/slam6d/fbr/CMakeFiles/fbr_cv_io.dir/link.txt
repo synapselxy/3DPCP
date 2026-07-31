@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../obj/libfbr_cv_io.a CMakeFiles/fbr_cv_io.dir/fbr_global.cc.o CMakeFiles/fbr_cv_io.dir/scan_cv.cc.o
+/usr/bin/ranlib ../../../obj/libfbr_cv_io.a

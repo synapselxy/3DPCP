@@ -1,0 +1,36 @@
+# CMake generated Testfile for 
+# Source directory: /home/xiaoyue/Documents/3DPCP/slam6d-code
+# Build directory: /home/xiaoyue/Documents/3DPCP/slam6d-code
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
+subdirs("src/show")
+subdirs("src/slam6d")
+subdirs("src/scanio")
+subdirs("src/scanserver")
+subdirs("src/segmentation")
+subdirs("src/normals")
+subdirs("src/veloslam")
+subdirs("src/qtshow")
+subdirs("src/grid")
+subdirs("src/pmd")
+subdirs("src/shapes")
+subdirs("src/floorplan")
+subdirs("src/thermo")
+subdirs("src/slam6d/fbr")
+subdirs("src/scanner")
+subdirs("src/model")
+subdirs("src/collision")
+subdirs("src/peopleremover")
+subdirs("src/spherical_quadtree")
+subdirs("src/cuda")
+subdirs("src/ros")
+subdirs("src/tools")
+subdirs("src/gps")
+subdirs("src/curvefusion")
+subdirs("src/mesh")
+subdirs("src/detectCylinder")
+subdirs("3rdparty")
+subdirs("src/calibration")
+subdirs("bindings")
+subdirs("testing")

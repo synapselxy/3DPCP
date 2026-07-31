@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.22)
+PROJECT(KD-TREE)
+CMAKE_MINIMUM_REQUIRED(VERSION 2.8 FATAL_ERROR)
+FIND_PACKAGE( OpenCV REQUIRED )
+message( ${OpenCV_LIBS} )
+ADD_EXECUTABLE(slam6d/kd.cc)
+#ADD_EXECUTABLE( kdtest kdtest.cc slam6d/kd.cc)
+#TARGET_INCLUDE_DIRECTORIES( kdtest PRIVATE include)
+#TARGET_LINK_LIBRARIES( kdtest ${OpenCV_LIBS})
+

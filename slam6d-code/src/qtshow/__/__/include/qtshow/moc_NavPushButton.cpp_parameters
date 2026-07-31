@@ -1,0 +1,12 @@
+-I/usr/include
+-I/usr/include
+-I/home/xiaoyue/Documents/3DPCP/slam6d-code/3rdparty/riegl/include
+-I/home/xiaoyue/Documents/3DPCP/slam6d-code/include
+-I/home/xiaoyue/Documents/3DPCP/slam6d-code/3rdparty/glui-2.36/include
+-I/home/xiaoyue/Documents/3DPCP/slam6d-code/src/qtshow
+-I/home/xiaoyue/Documents/3DPCP/slam6d-code/src/qtshow
+-DWITH_MMAP_SCAN
+-DWITH_OPENGL
+-o
+/home/xiaoyue/Documents/3DPCP/slam6d-code/src/qtshow/__/__/include/qtshow/moc_NavPushButton.cpp
+/home/xiaoyue/Documents/3DPCP/slam6d-code/include/qtshow/NavPushButton.h

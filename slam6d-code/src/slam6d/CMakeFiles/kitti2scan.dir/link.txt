@@ -1,0 +1,1 @@
+/usr/bin/c++   -DMAX_OPENMP_NUM_THREADS=16 -DOPENMP_NUM_THREADS=16 -fopenmp -DOPENMP -O3 -Wall -finline-functions -Wno-unused-but-set-variable -Wno-write-strings -Wno-char-subscripts -Wno-unused-result CMakeFiles/kitti2scan.dir/kitti2scan.cc.o -o ../../bin/kitti2scan   -L/home/xiaoyue/Documents/3DPCP/slam6d-code/obj  -L/home/xiaoyue/Documents/3DPCP/slam6d-code/lib 

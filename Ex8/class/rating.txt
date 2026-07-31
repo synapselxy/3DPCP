@@ -1,0 +1,2 @@
+ransac: 3.8/5 there is a wrong plane that is matched
+rht: 4/5 rht seems more "consistent", but still there exits some errors
